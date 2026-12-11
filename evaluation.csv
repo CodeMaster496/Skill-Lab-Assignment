@@ -1,0 +1,21 @@
+ticket_text,category,priority
+I was charged twice for my plan,Billing,P2
+Please send last month's invoice,Billing,P3
+An unauthorized payment appeared today,Billing,P1
+How can I change my billing cycle?,Billing,P4
+My refund is overdue,Billing,P3
+I am locked out of my account,Account,P2
+How do I change my profile picture?,Account,P4
+My account was hacked,Account,P1
+The password reset link expired,Account,P3
+I never received my OTP and cannot access my dashboard,Account,P2
+The app crashes on export,Bug,P3
+Our service is down for all users,Bug,P1
+The editor freezes and I am blocked,Bug,P2
+The error message is terrible,Bug,P3
+The screen turns white when I save,Bug,P3
+Feature request for dark mode,Other,P4
+Thanks for the great service,Other,P4
+Please contact our procurement team,Other,P3
+Where can I find your opening hours?,Other,P4
+We need urgent help with onboarding,Other,P2

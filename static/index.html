@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Relay • Ticket triage</title><link rel="stylesheet" href="/static/style.css">
+<header><nav><strong>◈ &nbsp;Relay</strong><span id="mode">Connecting…</span><a href="/docs">API docs ↗</a></nav></header>
+<main><h1>Ticket triage</h1>
+<div class="grid"><form id="form"><h2 id="title">New ticket</h2>
+<textarea id="body" aria-label="Ticket text" required maxlength="3000" placeholder="Paste a customer message here…"></textarea>
+<div class="actions"><button id="submit">Triage ticket</button><button type="button" id="upload">Import CSV</button><button type="button" id="cancel" hidden>Cancel</button></div>
+<input hidden id="file" type="file" accept=".csv"><small>CSV expects a ticket_text column • Up to 50 rows</small>
+</form><section><h2>Queue overview <span id="total"></span></h2><div id="charts"></div></section></div>
+<p role="status" id="status"></p>
+<div class="toolbar"><h2>Ticket history</h2><input type="search" id="search" placeholder="Search tickets" aria-label="Search tickets">
+<select id="category" aria-label="Category"><option value="">All categories</option><option>Billing</option><option>Account</option><option>Bug</option><option>Other</option></select>
+<select id="priority" aria-label="Priority"><option value="">All priorities</option><option>P1</option><option>P2</option><option>P3</option><option>P4</option></select></div>
+<div id="list"></div></main><script src="/static/script.js"></script></html>

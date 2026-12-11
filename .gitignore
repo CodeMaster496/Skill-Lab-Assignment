@@ -4,3 +4,13 @@ __pycache__/
 .env
 .vscode/
 .pytest_cache/
+
+.env
+.venv/
+__pycache__/
+*.pyc
+*.bak
+*.lnk
+.vscode/
+*.zip
+Relay/
